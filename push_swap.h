@@ -30,6 +30,10 @@ void		convert_num(char *arg, t_list **head, char **arr);
 void		del_node(void *content);
 float		disorder(t_list *head);
 
+//operations
+
+void		sa(t_list **stack_a);
+
 // libft 
 int			ft_atoi(const char *str);
 t_list		*ft_lstnew(int content);

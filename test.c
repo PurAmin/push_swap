@@ -23,3 +23,24 @@ int	main()
 
 
 }
+
+
+
+func(t_list **head)
+{
+
+	func2(head) // to modify
+
+	funf(*head)
+
+
+}
+
+
+
+int main()
+{
+	t_list	*head;
+
+	func(&head);
+}

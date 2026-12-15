@@ -38,19 +38,19 @@ void	initialize_a(t_list **head, char **av)
 int	main(int ac, char **av)
 {
 	t_list	*head;
-	float	diso;
+	// float	diso;
 
+	if (ac == 1)
+		return (0);
 	head = NULL;
-	(void)ac;
 	initialize_a(&head, av);
-	diso = disorder(head);
-	printf("the disorder is :%f\n", diso);
-	
+	// diso = disorder(head);
+	// printf("the disorder is :%.5f\n", diso);
+	sa(&head);
 	while (head)
 	{
 		printf("node : %d\n", head->content);
 		head = head->next;
 	}
-
-	return 0;
+	return (0);
 }

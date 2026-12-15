@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_split.c                                         :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: aghommit <aghommit@student.42.fr>          +#+  +:+       +#+        */
+/*   By: abdelhda <abdelhda@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/21 19:34:06 by aghommit          #+#    #+#             */
-/*   Updated: 2026/12/12 02:26:24 by aghommit         ###   ########.fr       */
+/*   Updated: 2026/12/12 15:42:16 by abdelhda         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -48,6 +48,7 @@ void	free_everything(char **arr)
 		i++;
 	}
 	free(arr);
+	arr = NULL;
 }
 	
 static size_t	fill_arr(const char *s, char **arr, size_t index)

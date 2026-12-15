@@ -15,7 +15,8 @@ SRC = push_swap.c \
 	libft/ft_split.c \
 	libft/ft_split_helper.c \
 	parser/parsing.c \
-	disorder.c
+	disorder.c \
+	operations/sa.c \
 
 OBJS = $(SRC:.c=.o)
 

@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   parsing.c                                          :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: aghommit <aghommit@student.42.fr>          +#+  +:+       +#+        */
+/*   By: abdelhda <abdelhda@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/12 02:09:27 by aghommit          #+#    #+#             */
-/*   Updated: 2026/12/12 05:10:38 by aghommit         ###   ########.fr       */
+/*   Updated: 2026/12/12 15:41:55 by abdelhda         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,12 +19,12 @@ void	check_string(char *arg, t_list **head)
 
 	arr = ft_split(arg);
 	if (!arr)
-		print_error(head);
+		print_error();
 	i = 0;
 	if (arr[0] == NULL)
 	{
 		free_everything(arr);
-		print_error(head);
+		print_error();
 	}
 	else
 	{
