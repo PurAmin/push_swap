@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   parsing.c                                          :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: abdelhda <abdelhda@student.42.fr>          +#+  +:+       +#+        */
+/*   By: aghommit <aghommit@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/12 02:09:27 by aghommit          #+#    #+#             */
-/*   Updated: 2026/12/12 15:41:55 by abdelhda         ###   ########.fr       */
+/*   Updated: 2026/12/15 19:49:40 by aghommit         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -67,18 +67,20 @@ void	convert_num(char *arg, t_list **head, char **arr)
 	ft_lstadd_back(head, temp);
 }
 
-int	check_flag(char *av)
+void	check_flag(char *av, int *algo, int *bench)
 {
-	if (ft_strstr(av, "--simple"))
-		return (SIMPLE);
-	else if (ft_strstr(av, "--medium"))
-		return (MEDIUM);
-	else if (ft_strstr(av, "--complex"))
-		return (COMPLEX);
-	else if (ft_strstr(av, "--bench"))
-		return (BENCH);
-	print_error();
-	return (0);
+	if (ft_strcmp(av, "--simple") == 0)
+		*algo = SIMPLE;
+	else if (ft_strcmp(av, "--medium") == 0)
+		*algo = MEDIUM;
+	else if (ft_strcmp(av, "--complex") == 0)
+		*algo = COMPLEX;
+	else if (ft_strcmp(av, "--adaptive") == 0)
+		*algo = ADAPTIVE;
+	else if (ft_strcmp(av, "--bench") == 0)
+		*bench = BENCH;
+	else
+		print_error();
 }
 
 void	check_duplicated(t_list *head, int nb, char **arr)

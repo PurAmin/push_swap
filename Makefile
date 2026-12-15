@@ -1,6 +1,6 @@
 NAME = push_swap
 CC = cc
-CFLAGS = -Wall -Wextra -Werror
+CFLAGS = -Wall -Wextra -Werror -I.
 SRC = push_swap.c \
 	libft/ft_atoi.c \
 	libft/ft_lstnew.c \
@@ -16,7 +16,8 @@ SRC = push_swap.c \
 	libft/ft_split_helper.c \
 	parser/parsing.c \
 	disorder.c \
-	operations/sa.c \
+	operations/swap.c \
+	operations/node_count.c
 
 OBJS = $(SRC:.c=.o)
 

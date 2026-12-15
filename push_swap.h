@@ -11,15 +11,16 @@ typedef struct s_list
 	struct s_list	*next;
 }	t_list;
 
-# define SIMPLE  1
-# define MEDIUM  2
-# define COMPLEX 3
-# define BENCH   4
+# define SIMPLE		1
+# define MEDIUM		2
+# define COMPLEX	3
+# define ADAPTIVE   4
+# define BENCH		5
 
 
 void		check_duplicated(t_list *head, int nb, char **arr);
 void		initialize_a(t_list **head, char **av);
-int			check_flag(char *av);
+void		check_flag(char *av, int *algo, int *bench);
 void		print_error();
 int			check_whi_pace(char c);
 void		check_num(char *arg, char **arr);
@@ -29,6 +30,7 @@ void		check_string(char *arg, t_list **head);
 void		convert_num(char *arg, t_list **head, char **arr);
 void		del_node(void *content);
 float		disorder(t_list *head);
+int			node_count(t_list *stack);
 
 //operations
 
