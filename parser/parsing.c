@@ -6,7 +6,7 @@
 /*   By: aghommit <aghommit@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/12 02:09:27 by aghommit          #+#    #+#             */
-/*   Updated: 2026/12/15 19:49:40 by aghommit         ###   ########.fr       */
+/*   Updated: 2026/12/17 20:36:58 by aghommit         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -67,18 +67,18 @@ void	convert_num(char *arg, t_list **head, char **arr)
 	ft_lstadd_back(head, temp);
 }
 
-void	check_flag(char *av, int *algo, int *bench)
+void	check_flag(char *av, t_config *cnf)
 {
 	if (ft_strcmp(av, "--simple") == 0)
-		*algo = SIMPLE;
+		cnf->strategy = SIMPLE;
 	else if (ft_strcmp(av, "--medium") == 0)
-		*algo = MEDIUM;
+		cnf->strategy = MEDIUM;
 	else if (ft_strcmp(av, "--complex") == 0)
-		*algo = COMPLEX;
+		cnf->strategy = COMPLEX;
 	else if (ft_strcmp(av, "--adaptive") == 0)
-		*algo = ADAPTIVE;
+		cnf->strategy = ADAPTIVE;
 	else if (ft_strcmp(av, "--bench") == 0)
-		*bench = BENCH;
+		cnf->bench = BENCH;
 	else
 		print_error();
 }

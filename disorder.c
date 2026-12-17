@@ -40,7 +40,7 @@ void	helper_disorder(t_list *head, float *mist, float *pairs)
 	}
 }
 
-float	disorder(t_list *head)
+void	disorder(t_list *head, t_config *cnf)
 {
 	float	mistakes;
 	float	total_pairs;
@@ -48,7 +48,7 @@ float	disorder(t_list *head)
 	mistakes = 0;
 	total_pairs = 0;
 	helper_disorder(head, &mistakes, &total_pairs);
-	return (mistakes / total_pairs);
+	cnf->disorder = mistakes / total_pairs;
 }
 
 

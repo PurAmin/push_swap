@@ -5,6 +5,7 @@ SRC = push_swap.c \
 	libft/ft_atoi.c \
 	libft/ft_lstnew.c \
 	libft/ft_lstadd_back.c \
+	libft/ft_lstadd_front.c \
 	libft/ft_lstclear.c \
 	libft/ft_lstlast.c \
 	libft/ft_lstdelone.c \
@@ -17,6 +18,12 @@ SRC = push_swap.c \
 	parser/parsing.c \
 	disorder.c \
 	operations/swap.c \
+	operations/ss.c \
+	operations/push.c \
+	operations/rotate.c \
+	operations/rr.c \
+	operations/reverse_rotate.c \
+	operations/rrr.c \
 	operations/node_count.c
 
 OBJS = $(SRC:.c=.o)

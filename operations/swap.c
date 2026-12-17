@@ -6,27 +6,22 @@
 /*   By: aghommit <aghommit@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/12 16:34:01 by abdelhda          #+#    #+#             */
-/*   Updated: 2026/12/15 21:49:40 by aghommit         ###   ########.fr       */
+/*   Updated: 2026/12/17 17:12:00 by aghommit         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
-void	sa(t_list **stack)
+void	swap(t_list **stack)
 {
 	t_list *first;
 	t_list *second;
-	int		count;
-	//int		num;
 	
-	count = node_count(*stack);
-	if (count <= 1)
+	if (!*stack || !(*stack)->next)
 		return ;
 	first = *stack;
 	second = first->next;
-
-	first->next
-	
-	printf("|%d|\n", second->next->content);
-	
+	first->next = second->next;
+	second->next = first;
+	*stack = second;
 }

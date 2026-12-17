@@ -1,29 +1,38 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   ft_memcmp.c                                        :+:      :+:    :+:   */
+/*   reverse_rotate.c                                   :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
 /*   By: aghommit <aghommit@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/10/16 13:39:34 by aghommit          #+#    #+#             */
-/*   Updated: 2026/11/03 12:55:57 by aghommit         ###   ########.fr       */
+/*   Created: 2026/12/17 17:15:26 by aghommit          #+#    #+#             */
+/*   Updated: 2026/12/17 19:15:29 by aghommit         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "libft.h"
+#include "push_swap.h"
 
-int	ft_memcmp(const void *s1, const void *s2, size_t n)
+void	reverse_rotate(t_list **stack)
 {
-	unsigned char	*ss1;
-	unsigned char	*ss2;
-	size_t			i;
+	t_list	*temp;
+	int		count;
+	t_list	*new_node;
+	int		i;
+	int		nb;
 
-	if (n == 0)
-		return (0);
-	ss1 = (unsigned char *)s1;
-	ss2 = (unsigned char *)s2;
-	i = 0;
-	while (ss1[i] == ss2[i] && i < n - 1)
+	if (!*stack || !(*stack)->next)
+		return ;
+	temp = *stack;
+	count = node_count(*stack);
+	i = 1;
+	while (i < count - 1)
+	{
+		temp = temp->next;
 		i++;
-	return ((unsigned char)ss1[i] - (unsigned char)ss2[i]);
+	}
+	nb = temp->next->content;
+	ft_lstdelone(temp->next, del_node);
+	temp->next = NULL;
+	new_node = ft_lstnew(nb);
+	ft_lstadd_front(stack, new_node);
 }
