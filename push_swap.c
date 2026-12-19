@@ -93,8 +93,6 @@ int	main(int ac, char **av)
 
 	start_working(&stack_a, &stack_b, &cnf);
 	//printf("the diso: %f\n", cnf.disorder);
-	// push(&stack_b, &stack_a);
-	// push(&stack_b, &stack_a);
 
 	//print_stacks(stack_a, stack_b);
 	return (0);
