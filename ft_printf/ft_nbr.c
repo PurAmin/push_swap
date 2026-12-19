@@ -3,14 +3,14 @@
 /*                                                        :::      ::::::::   */
 /*   ft_nbr.c                                           :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: abdelhda <abdelhda@student.42.fr>          +#+  +:+       +#+        */
+/*   By: aghommit <aghommit@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 16:30:22 by abdelhda          #+#    #+#             */
-/*   Updated: 2026/12/01 12:15:57 by abdelhda         ###   ########.fr       */
+/*   Updated: 2026/12/19 00:43:00 by aghommit         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "ft_printf.h"
+#include "push_swap.h"
 
 static int	ft_put(long long nbr)
 {

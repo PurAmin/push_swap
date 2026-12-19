@@ -3,14 +3,14 @@
 /*                                                        :::      ::::::::   */
 /*   ft_hex_ptr.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: abdelhda <abdelhda@student.42.fr>          +#+  +:+       +#+        */
+/*   By: aghommit <aghommit@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/26 13:53:49 by abdelhda          #+#    #+#             */
-/*   Updated: 2026/12/01 12:15:37 by abdelhda         ###   ########.fr       */
+/*   Updated: 2026/12/19 00:42:45 by aghommit         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "ft_printf.h"
+#include "push_swap.h"
 
 static int	ft_put_hex_u(unsigned long long num)
 {

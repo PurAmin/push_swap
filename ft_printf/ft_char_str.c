@@ -3,14 +3,14 @@
 /*                                                        :::      ::::::::   */
 /*   ft_char_str.c                                      :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: abdelhda <abdelhda@student.42.fr>          +#+  +:+       +#+        */
+/*   By: aghommit <aghommit@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 16:30:12 by abdelhda          #+#    #+#             */
-/*   Updated: 2026/11/30 17:37:28 by abdelhda         ###   ########.fr       */
+/*   Updated: 2026/12/19 02:01:13 by aghommit         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "ft_printf.h"
+#include "push_swap.h"
 
 int	ft_putchar(char c)
 {

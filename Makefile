@@ -15,16 +15,19 @@ SRC = push_swap.c \
 	libft/ft_strstr.c \
 	libft/ft_split.c \
 	libft/ft_split_helper.c \
+	ft_printf/ft_printf.c \
+	ft_printf/ft_hex_ptr.c \
+	ft_printf/ft_char_str.c \
+	ft_printf/ft_nbr.c \
 	parser/parsing.c \
 	disorder.c \
+	benchmark.c \
 	operations/swap.c \
-	operations/ss.c \
 	operations/push.c \
 	operations/rotate.c \
-	operations/rr.c \
 	operations/reverse_rotate.c \
-	operations/rrr.c \
-	operations/node_count.c
+	operations/node_count.c \
+	algorithms/sort_three.c 
 
 OBJS = $(SRC:.c=.o)
 

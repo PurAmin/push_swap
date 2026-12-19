@@ -3,14 +3,14 @@
 /*                                                        :::      ::::::::   */
 /*   ft_printf.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: abdelhda <abdelhda@student.42.fr>          +#+  +:+       +#+        */
+/*   By: aghommit <aghommit@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/26 13:22:34 by abdelhda          #+#    #+#             */
-/*   Updated: 2026/12/01 17:35:41 by abdelhda         ###   ########.fr       */
+/*   Updated: 2026/12/19 00:52:52 by aghommit         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "ft_printf.h"
+#include "push_swap.h"
 
 int	check_format(char c, va_list *args)
 {

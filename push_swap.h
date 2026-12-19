@@ -15,7 +15,7 @@ typedef struct s_config
 {
 	int		strategy;
 	int		bench;
-	float	disorder;
+	double	disorder;
 	int		sa;
 	int		sb;
 	int		ss;
@@ -36,6 +36,8 @@ typedef struct s_config
 # define ADAPTIVE	4
 # define BENCH		5
 
+# define LOW_HEX "0123456789abcdef"
+# define UPPER_HEX "0123456789ABCDEF"
 
 void		check_duplicated(t_list *head, int nb, char **arr);
 void		initialize_a(t_list **head, char **av, t_config *cnf);
@@ -51,14 +53,20 @@ void		del_node(void *content);
 void		disorder(t_list *head, t_config *cnf);
 int			node_count(t_list *stack);
 
-//operations
+void		print_bench(t_config *cnf);
+void		sort_three(t_list **stack_a, t_config *cnf);
 
-void		swap(t_list **stack);
+//operations
+void		sa(t_list **stack_a);
+void		sb(t_list **stack_b);
 void		ss(t_list **stack_a, t_list **stack_b);
-void		push(t_list **dst, t_list **src);
-void		rotate(t_list **stack);
+void		pa(t_list **stack_a, t_list **stack_b);
+void		pb(t_list **stack_a, t_list **stack_b);
+void		ra(t_list **stack_a);
+void		rb(t_list **stack_b);
 void		rr(t_list **stack_a, t_list **stack_b);
-void		reverse_rotate(t_list **stack);
+void		rra(t_list **stack_a);
+void		rrb(t_list **stack_b);
 void		rrr(t_list **stack_a, t_list **stack_b);
 
 // libft 
@@ -74,5 +82,13 @@ int			ft_strcmp(const char *s1, const char *s2);
 int			ft_isdigit(int c);
 char		**ft_split(char const *s);
 char		*ft_strstr(const char *haystack, const char *needle);
+
+//printf
+int		ft_printf(const char *format, ...);
+int		ft_putchar(char c);
+int		ft_putnbr(long long nbr);
+int		ft_putstr(char *str);
+int		ft_put_hex(unsigned long long num, char c);
+int		ft_put_ptr(void *ptr, char c);
 
 #endif

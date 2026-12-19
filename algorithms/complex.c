@@ -1,19 +1,19 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   rr.c                                               :+:      :+:    :+:   */
+/*   complex.c                                          :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
 /*   By: aghommit <aghommit@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/12/17 14:08:47 by aghommit          #+#    #+#             */
-/*   Updated: 2026/12/17 14:10:03 by aghommit         ###   ########.fr       */
+/*   Created: 2026/12/19 05:44:30 by aghommit          #+#    #+#             */
+/*   Updated: 2026/12/19 05:45:52 by aghommit         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
-void	rr(t_list **stack_a, t_list **stack_b)
+
+void	radix_sort(t_list **stack_a, t_list **stack_b, t_config *cnf)
 {
-	rotate(stack_a);
-	rotate(stack_b);
+	
 }
