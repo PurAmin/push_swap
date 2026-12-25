@@ -44,7 +44,10 @@ void	start_working(t_list **stack_a, t_list **stack_b, t_config *cnf)
 	else if (cnf->strategy == MEDIUM)
 		printf("work with medium\n");
 	else if (cnf->strategy == COMPLEX)
+	{
 		printf("work with complex\n");
+		radix_sort(stack_a, stack_b, cnf);
+	}
 	else if (cnf->strategy == ADAPTIVE)
 	{
 		if (cnf->disorder < 0.2)

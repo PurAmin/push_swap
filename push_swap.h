@@ -8,6 +8,7 @@
 typedef struct s_list
 {
 	int				content;
+	int				index;
 	struct s_list	*next;
 }	t_list;
 
@@ -55,6 +56,9 @@ int			node_count(t_list *stack);
 
 void		print_bench(t_config *cnf);
 void		sort_three(t_list **stack_a, t_config *cnf);
+
+//algorithms
+void		radix_sort(t_list **stack_a, t_list **stack_b, t_config *cnf);
 
 //operations
 void		sa(t_list **stack_a);

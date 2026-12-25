@@ -6,7 +6,7 @@
 /*   By: aghommit <aghommit@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/29 12:32:30 by abdelhda          #+#    #+#             */
-/*   Updated: 2026/12/10 18:39:14 by aghommit         ###   ########.fr       */
+/*   Updated: 2026/12/20 17:25:19 by aghommit         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -20,6 +20,7 @@ t_list	*ft_lstnew(int content)
 	if (!node)
 		return (NULL);
 	node->content = content;
+	node->index = 0;
 	node->next = NULL;
 	return (node);
 }

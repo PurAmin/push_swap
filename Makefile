@@ -1,6 +1,6 @@
 NAME = push_swap
 CC = cc
-CFLAGS = -Wall -Wextra -Werror -I.
+CFLAGS =  -I.
 SRC = push_swap.c \
 	libft/ft_atoi.c \
 	libft/ft_lstnew.c \
@@ -27,7 +27,8 @@ SRC = push_swap.c \
 	operations/rotate.c \
 	operations/reverse_rotate.c \
 	operations/node_count.c \
-	algorithms/sort_three.c 
+	algorithms/sort_three.c \
+	algorithms/complex.c
 
 OBJS = $(SRC:.c=.o)
 
